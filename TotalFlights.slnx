@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="TotalFlights.Tests/TotalFlights.Tests.csproj" />
+  <Project Path="TotalFlights/TotalFlights.csproj" />
+</Solution>

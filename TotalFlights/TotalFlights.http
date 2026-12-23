@@ -1,0 +1,153 @@
+﻿@TotalFlights_HostAddress = http://localhost:8080
+
+POST {{TotalFlights_HostAddress}}/calculate
+Content-Type: application/json
+
+[
+  {
+    "SourceCode": "SFO",
+    "DestinationCode": "EWR"
+  }
+]
+
+###
+POST {{TotalFlights_HostAddress}}/calculate
+Content-Type: application/json
+
+[
+  {
+    "SourceCode": "ATL",
+    "DestinationCode": "EWR"
+  },
+  {
+    "SourceCode": "SFO",
+    "DestinationCode": "ATL"
+  }
+]
+
+###
+POST {{TotalFlights_HostAddress}}/calculate
+Content-Type: application/json
+
+[
+  {
+    "SourceCode": "IND",
+    "DestinationCode": "EWR"
+  },
+  {
+    "SourceCode": "SFO",
+    "DestinationCode": "ATL"
+  },
+  {
+    "SourceCode": "GSO",
+    "DestinationCode": "IND"
+  },
+  {
+    "SourceCode": "ATL",
+    "DestinationCode": "GSO"
+  }
+]
+
+###
+POST {{TotalFlights_HostAddress}}/calculate
+Content-Type: application/json
+
+[
+  {
+    "SourceCode": "IND1",
+    "DestinationCode": "EWR"
+  },
+  {
+    "SourceCode": "SFO",
+    "DestinationCode": "ATL"
+  },
+  {
+    "SourceCode": "GSO",
+    "DestinationCode": "IND"
+  },
+  {
+    "SourceCode": "ATL",
+    "DestinationCode": "GSO"
+  }
+]
+###
+POST {{TotalFlights_HostAddress}}/calculate
+Content-Type: application/json
+[
+  {
+    "SourceCode": "A",
+    "DestinationCode": "B"
+  },
+  {
+    "SourceCode": "B",
+    "DestinationCode": "C"
+  },
+  {
+    "SourceCode": "C",
+    "DestinationCode": "B"
+  }
+]
+###
+POST {{TotalFlights_HostAddress}}/calculate
+Content-Type: application/json
+[
+  {
+    "SourceCode": "D",
+    "DestinationCode": "C"
+  },
+  {
+    "SourceCode": "A",
+    "DestinationCode": "B"
+  },
+  {
+    "SourceCode": "C",
+    "DestinationCode": "D"
+  },
+  {
+    "SourceCode": "B",
+    "DestinationCode": "C"
+  }
+]
+###
+POST {{TotalFlights_HostAddress}}/calculate
+Content-Type: application/json
+[
+  {
+    "SourceCode": "A",
+    "DestinationCode": "B"
+  },
+  {
+    "SourceCode": "A",
+    "DestinationCode": "C"
+  }
+]
+###
+POST {{TotalFlights_HostAddress}}/calculate
+Content-Type: application/json
+[
+  {
+    "SourceCode": "A",
+    "DestinationCode": "B"
+  },
+  {
+    "SourceCode": "C",
+    "DestinationCode": "B"
+  }
+]
+###
+POST {{TotalFlights_HostAddress}}/calculate
+Content-Type: application/json
+[]
+###
+POST {{TotalFlights_HostAddress}}/calculate
+Content-Type: application/json
+[
+  {
+    "SourceCode": "",
+    "DestinationCode": "B"
+  },
+  {
+    "SourceCode": "B",
+    "DestinationCode": "C"
+  }
+]
