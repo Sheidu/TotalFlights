@@ -108,4 +108,3 @@ With the default `http` launch profile, the API listens at `http://localhost:808
 ```bash
 dotnet test TotalFlights.Tests/TotalFlights.Tests.csproj
 ```
-# TotalFlights
